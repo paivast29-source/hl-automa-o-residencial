@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { contato, cookies, menu, politicas } from '../data/siteData.js'
+import { assinatura, contato, cookies, menu, politicas } from '../data/siteData.js'
 import { DadosContato, Logo, Modal } from './base.jsx'
 
 const CHAVE = 'hl-cookies'
@@ -48,6 +48,12 @@ export default function Rodape() {
             <button type="button" onClick={() => setPolitica('cookies')}>Política de Cookies</button>
             <button type="button" onClick={() => setBanner(true)}>Rever cookies</button>
           </div>
+        </div>
+        <div className="largura assinatura">
+          <a href={assinatura.url} target="_blank" rel="noopener" aria-label={`${assinatura.texto} ${assinatura.nome} (abre em nova aba)`}>
+            <span>{assinatura.texto}</span>
+            <img src={assinatura.logo} alt="" width="707" height="304" loading="lazy" />
+          </a>
         </div>
       </footer>
 

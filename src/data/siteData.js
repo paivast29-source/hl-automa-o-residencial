@@ -72,6 +72,14 @@ export const menu = [
 ]
 export const ctaMenu = 'Solicitar Projeto'
 
+// Assinatura no rodapé: quem desenvolveu o site
+export const assinatura = {
+  texto: 'Site desenvolvido por',
+  nome: 'Paiva Studio',
+  logo: '/images/logo-paiva.svg',
+  url: 'https://paivast.com.br',
+}
+
 /* ---------- 4. HERO ----------------------------------------------------
    Fonte: página inicial do site da HL.                                    */
 export const hero = {

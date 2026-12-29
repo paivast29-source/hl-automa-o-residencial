@@ -355,6 +355,12 @@ p { text-wrap: pretty; }
 .rodape-fim button { min-height: 2.75rem; }
 @media (min-width: 900px) { .rodape-grade { grid-template-columns: 5fr 4fr 3fr; } }
 
+.assinatura { margin-top: 1.5rem; }
+.assinatura a { display: flex; align-items: center; justify-content: center; gap: 1rem; padding-top: 1.75rem; border-top: 1px solid var(--linha-escura); font-size: .875rem; color: #a2a5aa; }
+.assinatura a:hover { text-decoration: none; }
+.assinatura img { width: auto; height: 1.875rem; transition: transform .4s var(--suave); }
+.assinatura a:hover img { transform: translateX(4px); }
+
 .cookies { position: fixed; z-index: 15; left: 1rem; right: 1rem; bottom: 1rem; max-width: 27rem; margin-left: auto; padding: 1.25rem; background: #fff; color: var(--texto-2); border: 1px solid var(--linha); font-size: .875rem; line-height: 1.55; animation: subir .7s var(--suave) backwards; }
 @keyframes subir { from { transform: translateY(1.5rem); opacity: 0; } }
 .cookies > div { display: flex; gap: .6rem; margin-top: 1rem; }
